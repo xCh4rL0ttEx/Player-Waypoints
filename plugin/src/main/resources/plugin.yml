@@ -1,0 +1,26 @@
+name: PlayerWaypoints
+prefix: Waypoints
+version: "${version}"
+main: info.xcharlottex.playerwaypoints.PlayerWaypoints
+api-version: "26.3"
+author: xCh4rL0ttEx
+website: https://xcharlottex.info
+description: Server and team waypoints for the Player Waypoints mod
+libraries:
+  - org.jetbrains.kotlin:kotlin-stdlib:${kotlin}
+commands:
+  waypoint:
+    description: See and share waypoints
+    usage: /waypoint [list|team|unteam|give|set|delete|reload]
+    aliases: [waypoints, wp]
+    permission: waypoints.use
+permissions:
+  waypoints.use:
+    description: See the server's and your team's waypoints with /waypoint
+    default: true
+  waypoints.share:
+    description: Share waypoints with your team or another player
+    default: true
+  waypoints.admin:
+    description: Set and delete the server's waypoints, and reload the config
+    default: op

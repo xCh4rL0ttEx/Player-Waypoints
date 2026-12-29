@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "playerwaypoints",
+  "version": "${version}",
+  "name": "Player Waypoints",
+  "description": "Mark places with beams, labels and distances. Shows them on Player Map too.",
+  "authors": [
+    "xCh4rL0ttEx"
+  ],
+  "contact": {
+    "homepage": "https://xcharlottex.info",
+    "sources": "https://github.com/xCh4rL0ttEx/Player-Waypoints"
+  },
+  "license": "All rights reserved",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "info.xcharlottex.playerwaypoints.mod.WaypointsMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

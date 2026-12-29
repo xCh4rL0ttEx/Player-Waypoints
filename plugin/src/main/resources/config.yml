@@ -1,0 +1,52 @@
+# Show markers and beams in the world. Turn this off and waypoints only show on Player Map
+in-world: true
+
+# Let the mod mark where you last died
+death-points: true
+
+# Show players their own graves. Needs Player Graves 0.2.0 or newer
+graves: true
+
+# How many waypoints each player can share with their team. Needs Player Teams
+max-shared: 10
+
+# Seconds between giving waypoints to other players
+give-seconds: 5
+
+# Different rules for some worlds. in-world and death-points work here, for example:
+# worlds:
+#   pvp:
+#     in-world: false
+#     death-points: false
+worlds: {}
+
+# Colours look like <gray>, <white>, <bold> or <#9ca3af>
+prefix: "<dark_gray>[</dark_gray><white>Waypoints</white><dark_gray>]</dark_gray>"
+
+# You can use: <name> <where> <player> <max>
+# <point-colour> is the waypoint's own colour, and <add> is the button
+messages:
+  list: "Waypoints you can see:"
+  line: "<gray>  <point-colour><name></point-colour> at <white><where></white></gray>"
+  line-from: "<gray>  <point-colour><name></point-colour> at <white><where></white>, from <white><player></white></gray>"
+  none: "There aren't any waypoints yet."
+  help: "<white>/waypoint</white> see them all<newline><white>/waypoint team \\<name> [colour]</white> share where you are with your team, <white>/waypoint unteam \\<name></white> to stop<newline><white>/waypoint give \\<player> \\<name> [colour]</white> send someone where you are"
+  shared: "Shared <point-colour><name></point-colour> with your team."
+  team-shared: "<white><player></white> shared <point-colour><name></point-colour> with the team, at <white><where></white>."
+  unshared: "<white><name></white> isn't shared any more."
+  gave: "Sent <point-colour><name></point-colour> to <white><player></white>."
+  offer: "<white><player></white> sent you <point-colour><name></point-colour> at <white><where></white>. <add><white>[Add]</white></add>"
+  offer-no-mod: "<white><player></white> sent you <point-colour><name></point-colour> at <white><where></white>."
+  offer-gone: "That one has run out."
+  needs-mod: "You need the Player Waypoints mod for that."
+  no-team: "You're not in a team."
+  too-many: "You can only share <white><max></white> with your team."
+  slow-down: "Wait a few seconds before sending another."
+  no-player: "<white><player></white> isn't online."
+  no-such: "There's no waypoint called <white><name></white>."
+  bad-name: "Give it a name up to 24 letters long, like <white>/waypoint team Village orange</white>."
+  set: "Everyone can see <point-colour><name></point-colour> now, at <white><where></white>."
+  deleted: "<white><name></white> deleted."
+  no-permission: "You can't do that."
+  players-only: "Only players can do that."
+  reloaded: "Config reloaded."
